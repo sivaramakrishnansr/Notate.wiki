@@ -1,12 +1,12 @@
-## What is Notate?
+### What is Notate?
 
 Notate converts live instruments and vocals into musical notation on the fly.
 
-## How does it Work?
+### How does it Work?
 
 ![Flow-Chart](https://github.com/sivaramakrishnansr/Notate/blob/master/app/src/main/res/drawable/Flow-Chart.png)
 
-## What is the Yin Algorithm?
+### What is the Yin Algorithm?
 
 Yin algorithm is presented for the estimation of the fundamental frequency (F0) of speech or
 musical sounds. It is based on the well-known autocorrelation method with a number of
@@ -15,11 +15,11 @@ rates are about three times lower than the best competing methods, as evaluated 
 speech recorded together with a laryngograph signal. There is no upper limit on the frequency
 search range, so the algorithm is suited for high-pitched voices and music. 
 
-## How does the Convertion of PCM to WAV take place?
+### How does the Convertion of PCM to WAV take place?
 
 The header of the wave file is written to the filewhich is provided [here](http://ccrma.stanford.edu/courses/422/projects/WaveFormat/) . After the header is written, the raw PCM data is written to the file. The header consists of either an integer value , a string value or a short value. Functions has been created to write to the file.
 
-## Why convert PCM to WAV?
+### Why convert PCM to WAV?
 
 This enables the user to play his/her recording in any native music player. Also enables the user to share the recording with other users of the application.
 
