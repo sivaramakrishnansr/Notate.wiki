@@ -23,3 +23,9 @@ The header of the wave file is written to the filewhich is provided [here](http:
 
 This enables the user to play his/her recording in any native music player. Also enables the user to share the recording with other users of the application.
 
+### How does the Application Map the Pitch to Notes?
+
+The pitch returned by Yin can be mapped as follows:
+
+![Pitch to Note Mapping](https://github.com/sivaramakrishnansr/Notate/blob/master/app/src/main/res/drawable/freq-mapping.JPG)
+
