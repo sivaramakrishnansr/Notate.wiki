@@ -1,6 +1,6 @@
 ### What is Notate?
 
-Notate records and converts live instruments and vocals into musical notation on the fly.
+Notate is an Android Application which records and converts live instruments and vocals into musical notation on the fly.
 
 ### How does it Work?
 
