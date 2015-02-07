@@ -15,6 +15,8 @@ rates are about three times lower than the best competing methods, as evaluated 
 speech recorded together with a laryngograph signal. There is no upper limit on the frequency
 search range, so the algorithm is suited for high-pitched voices and music. 
 
+Fast Fourier Transform could have been an alternative to Yin, but the former has found to be suboptimal and has worked in only a few cases.
+
 ### How does the Convertion of PCM to WAV take place?
 
 The header of the wave file is written to the filewhich is provided [here](http://ccrma.stanford.edu/courses/422/projects/WaveFormat/) . After the header is written, the raw PCM data is written to the file. The header consists of either an integer value , a string value or a short value. Functions has been created to write to the file.
@@ -28,4 +30,16 @@ This enables the user to play his/her recording in any native music player. Also
 The pitch returned by Yin can be mapped as follows:
 
 ![Pitch to Note Mapping](https://github.com/sivaramakrishnansr/Notate/blob/master/app/src/main/res/drawable/freq-mapping.JPG)
+
+
+
+### Screenshots
+![Tab1](https://github.com/sivaramakrishnansr/Home-Automation/blob/master/Pictures%20fo%20Wiki/tab1.jpg)
+
+![Tab2](https://github.com/sivaramakrishnansr/Home-Automation/blob/master/Pictures%20fo%20Wiki/tab2.jpg)
+
+![Tab3](https://github.com/sivaramakrishnansr/Home-Automation/blob/master/Pictures%20fo%20Wiki/tab3.jpg)
+
+
+### Testing
 
