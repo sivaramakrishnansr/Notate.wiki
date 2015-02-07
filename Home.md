@@ -42,3 +42,9 @@ The pitch returned by Yin can be mapped as follows:
 
 
 ### Testing
+
+The application was tested along with an another application [PitchLab] (https://play.google.com/store/apps/details?id=com.symbolic.pitchlab&hl=en) which is used for guitar tuning. The pitch returned by Notate and PitchLab were identical. This verifies the credibility of the application and the algorithm
+
+### Future Improvements
+
+There is a lot of scope for improvement with this application. A better intereactive music player can be created where the user can slow down the speed of recording, which would assist in learning. Also, the application can implement sharing of the recorded files using other applications such as viber and whatsapp.
