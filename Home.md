@@ -1,4 +1,4 @@
-````### What is Notate?
+### What is Notate?
 
 Notate is an Android Application which records and converts live instruments and vocals into musical notation on the fly.
 
@@ -34,11 +34,11 @@ The pitch returned by Yin can be mapped as follows:
 
 
 ### Screenshots
-![100px|Tab1](https://github.com/sivaramakrishnansr/Home-Automation/blob/master/Pictures%20fo%20Wiki/tab1.jpg)
+![Tab1](https://github.com/sivaramakrishnansr/Home-Automation/blob/master/Pictures%20fo%20Wiki/rsz_tab1.jpg)
 
-![Tab2](https://github.com/sivaramakrishnansr/Home-Automation/blob/master/Pictures%20fo%20Wiki/tab2.jpg)
+![Tab2](https://github.com/sivaramakrishnansr/Home-Automation/blob/master/Pictures%20fo%20Wiki/rsz_tab2.jpg)
 
-![Tab3](https://github.com/sivaramakrishnansr/Home-Automation/blob/master/Pictures%20fo%20Wiki/tab3.jpg)
+![Tab3](https://github.com/sivaramakrishnansr/Home-Automation/blob/master/Pictures%20fo%20Wiki/rsz_tab3.jpg)
 
 
 ### Testing
