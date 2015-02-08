@@ -4,7 +4,7 @@ Notate is an Android Application which records and converts live instruments and
 
 ### How does it Work?
 
-![Flow-Chart](https://github.com/sivaramakrishnansr/Notate/blob/master/app/src/main/res/drawable/Flow-Chart.png)
+![Flow-Chart](https://github.com/sivaramakrishnansr/Home-Automation/blob/master/Pictures%20fo%20Wiki/Flow-Chart.png)
 
 ### What is the Yin Algorithm?
 
@@ -29,7 +29,7 @@ This enables the user to play his/her recording in any native music player. Also
 
 The pitch returned by Yin can be mapped as follows:
 
-![Pitch to Note Mapping](https://github.com/sivaramakrishnansr/Notate/blob/master/app/src/main/res/drawable/freq-mapping.JPG)
+![Pitch to Note Mapping](https://github.com/sivaramakrishnansr/Home-Automation/blob/master/Pictures%20fo%20Wiki/freq-mapping.jpg.JPG)
 
 
 
