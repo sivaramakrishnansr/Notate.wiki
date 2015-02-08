@@ -43,7 +43,8 @@ The pitch returned by Yin can be mapped as follows:
 
 ### Testing
 
-The application was tested along with an another application [PitchLab] (https://play.google.com/store/apps/details?id=com.symbolic.pitchlab&hl=en) which is used for guitar tuning. The pitch returned by Notate and PitchLab were identical. This verifies the credibility of the application and the algorithm
+A [tone generator](http://onlinetonegenerator.com/) was used to generate different pitch. 
+The application was tested with different ranges of frequencies. Along with this, the frequency of the tone generated was also tested using [PitchLab] (https://play.google.com/store/apps/details?id=com.symbolic.pitchlab&hl=en) . Notate returned identical results to both the tone generator and pitchlab.
 
 ### Future Improvements
 
