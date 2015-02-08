@@ -46,6 +46,12 @@ The pitch returned by Yin can be mapped as follows:
 A [tone generator](http://onlinetonegenerator.com/) was used to generate different pitch. 
 The application was tested with different ranges of frequencies. Along with this, the frequency of the tone generated was also tested using [PitchLab] (https://play.google.com/store/apps/details?id=com.symbolic.pitchlab&hl=en) . Notate returned identical results to both the tone generator and pitchlab.
 
+The results for testing a pitch of frequency 440Hz for both PitchLab and Notate is shown Below
+
+![Notate - 440](https://github.com/sivaramakrishnansr/Home-Automation/blob/master/Pictures%20fo%20Wiki/testing1.jpg)
+
+![PitchLab 440](https://github.com/sivaramakrishnansr/Home-Automation/blob/master/Pictures%20fo%20Wiki/testing2.jpg)
+
 ### Future Improvements
 
 There is a lot of scope for improvement with this application. A better intereactive music player can be created where the user can slow down the speed of recording, which would assist in learning. Also, the application can implement sharing of the recorded files using other applications such as viber and whatsapp.
